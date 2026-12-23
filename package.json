@@ -3,11 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "description": "Backend de MoneyTrack con Node.js y Express",
-  "main": "src/server.ts",
-  "scripts": {
-    "start": "node src/server.ts",
-    "dev": "node --watch src/server.ts"
-  },
+  "main": "dist/server.js",
+"scripts": {
+  "start": "node dist/server.js",
+  "dev": "tsx watch src/server.ts",
+  "build": "tsc",
+  "check": "tsc --noEmit"
+},
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
